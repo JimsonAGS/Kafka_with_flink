@@ -26,3 +26,7 @@ The example assumes localhost:9092. For a managed broker use its librdkafka sett
 Each JSON record contains email, name, address, product, price, productid and date. The key is email:name. The producer defaults to ten events and checks delivery after a 30-second flush. The preview uses group order-preview with automatic commits disabled. It can replay earlier records and exits with an error after a ten-second idle poll.
 
 Run `python -m unittest discover -s tests -v` for broker-free tests.
+
+## License
+
+The original source code and documentation are available under the [MIT License](LICENSE). This grant excludes media, presentations and third-party materials. Third-party components retain their own licenses.
